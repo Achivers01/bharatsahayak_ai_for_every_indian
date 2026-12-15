@@ -40,6 +40,7 @@ export type Database = {
           target_beneficiaries: string | null
           verification_items: string[] | null
         }
+        ComputedFields: never
         Relationships: []
       }
     }
