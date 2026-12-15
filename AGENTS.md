@@ -32,3 +32,4 @@ use the editor.
 ## Architecture
 
 - Keep the public demonstration scheme catalog in Lovable Cloud, while keeping saved schemes, recent activity, language preference, and the single conversation in browser storage because sign-in is optional and chat was selected as browser-only.
+- Keep page content in file-based TanStack routes, shared browser UI in components, pure matching/answer logic in client-safe modules, and model inference in the chat server route so UI, rules, and secrets stay separated.
